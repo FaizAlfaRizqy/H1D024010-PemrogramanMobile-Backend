@@ -1,0 +1,19 @@
+$kind: http-request
+name: /registrasi
+description: ""
+url: /registrasi
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \"nama\" : \"string\",\r
+
+    \"email\" : \"string, unique\",\r
+
+    \"password\" : \"string\"\r
+
+    }\r\n"
+order: 1000

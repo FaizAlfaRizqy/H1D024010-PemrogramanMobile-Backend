@@ -1,0 +1,8 @@
+$kind: http-request
+name: /produk
+description: ""
+url: /produk
+method: GET
+headers:
+  Content-Type: application/json
+order: 3000

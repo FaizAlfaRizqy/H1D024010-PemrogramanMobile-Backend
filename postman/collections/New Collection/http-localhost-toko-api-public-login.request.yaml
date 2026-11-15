@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost/toko-api/public/login
+description: ""
+url: http://localhost/toko-api/public/login
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "email": "admin@admin.com",
+        "password": "admin"
+    }
+order: 9000

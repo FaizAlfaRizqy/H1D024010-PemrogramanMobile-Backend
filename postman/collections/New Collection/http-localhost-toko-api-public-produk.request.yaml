@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost/toko-api/public/produk
+description: ""
+url: http://localhost/toko-api/public/produk
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"kode_produk\":\"A001\",\r
+
+    \    \"nama_produk\":\"Realme Smart TV 50 Inch\",\r
+
+    \    \"harga\":5700000\r
+
+    }"
+order: 8000

@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost/toko-api/public/registrasi
+description: ""
+url: http://localhost/toko-api/public/registrasi
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama\":\"Administrator\",\r
+
+    \    \"email\":\"admin@admin.com\",\r
+
+    \    \"password\":\"admin\"\r
+
+    }"
+order: 7000

@@ -1,0 +1,19 @@
+$kind: http-request
+name: /produk/{id}/update
+description: ""
+url: /produk/{id}/update
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \"kode_produk\" : \"string\",\r
+
+    \"nama_produk\" : \"string\",\r
+
+    \"harga\" : \"integer\"\r
+
+    }"
+order: 4000

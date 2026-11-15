@@ -1,0 +1,5 @@
+$kind: collection
+auth:
+  - id: e0c60f2c-d255-4c68-8e55-1ec8ca7e4d26
+    type: apikey
+    name: API Key

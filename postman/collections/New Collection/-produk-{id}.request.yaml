@@ -1,0 +1,8 @@
+$kind: http-request
+name: /produk/{id}
+description: ""
+url: /produk/{id}
+method: DELETE
+headers:
+  Content-Type: application/jsonz
+order: 6000
